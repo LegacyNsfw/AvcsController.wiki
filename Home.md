@@ -6,6 +6,8 @@ Goals:
 
 * Use readily available, off-the-shelf components.
 
+* Vary exhaust cam retard with RPM. Perhaps with intake manifold pressure too, but that's not a high priority yet.
+
 * Monitor the state of the device from the driver's seat using a PLX DM-100. This product is likely to be retired, which is unfortunate.
 
 * Monitor the state of the device with a laptop using the same USB cable used to reprogram the Arduino.
