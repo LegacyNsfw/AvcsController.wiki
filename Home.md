@@ -6,6 +6,10 @@ Goals:
 
 * Use readily available, off-the-shelf components.
 
+* Monitor the state of the device from the driver's seat using a PLX DM-100. This product is likely to be retired, which is unfortunate.
+
+* Monitor the state of the device with a laptop using the same USB cable used to reprogram the Arduino.
+
 Design:
 
 * The whole thing is built around an Arduino Due. I don't think the Uno has enough processing power to keep up with the timing requirements.
@@ -16,6 +20,10 @@ Design:
 
 * The solenoid outputs are PWM signals, with Arduino output pins driving FQP50N06L transistors. 5A 60V diodes are used to limit reverse current back to the transistor outputs. (A schematic is in the repository.)
 
-* For sanity-checking purposes, the Arduino computes the RPM of the crank and both camshafts independently. (At some point it would be smart to add code to assert that they're similar.)  The crank RPM is used to look up the desired amount of camshaft retard. The camshaft RPM values are not used except for debugging.
+* A PLX oil temperature sensor is used to prevent the device from activating until the engine comes up to temperature. This may or may not be necessary, but the stock ECU doesn't activate AVCS until the water temperature is up to roughly 150F, so I did something similar. Also, I wanted an oil temperature gauge anyway. 
 
-* The Arduino starts a timer when the crankshaft sensor signal begins. When the signal from each cam sensor arrives, it computes the amount of camshaft rotation that elapsed between the two signals (based on the RPM and elapsed time).n 
+* For sanity-checking purposes, the Arduino computes the RPM of the crank and both camshafts independently. (At some point it would be smart to add code to assert that they're similar.)  The crank RPM is used to look up the desired amount of camshaft retard. The camshaft RPM values are not used, except for monitoring and debugging.
+
+* The Arduino starts a timer when the crankshaft sensor signal begins. When the signal from each cam sensor arrives, it computes the amount of camshaft rotation that elapsed between the two signals (based on the RPM and elapsed time). 
+
+* The device can measure the cam angles with the solenoids at rest, and would calculate the amount of retard by subtracting the baseline angle from the measured angle. You can still do this by setting the useStaticBaseline flag to 0, and I recommend it for initial testing. However the baseline angle measurement must be taken when the engine is running at a constant speed, and the engine speed varies far too much during idle, so this wasn't very reliable. To get an accurate baseline measurement, rev the engine to 2500 or so for several seconds while logging the baseline angle with a laptop, average the values, put them in ExhaustCamState.cpp, and set the useStaticBaseline flag to 1.
