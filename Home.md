@@ -2,13 +2,13 @@ Goals:
 
 * Manage exhaust cam timing on a dual-AVCS Subaru engine with a single-AVCS ECU. This was developed for use in a 2005 Legacy GT (intake AVCS) that had a motor built with 2008 STI heads (dual AVCS).
 
-* No connection to the factory ECU, just because the idea frightens me. This is by far the most complicated thing I've done with electronics, so I expected to make plenty of mistakes along the way.
+* No connection to the factory ECU, just because the idea frightens me. This is by far the most complicated thing I've done with electronics, so I expected to make plenty of mistakes along the way, and didn't want to risk frying my ECU.
 
 * Use readily available, off-the-shelf components.
 
 * Vary exhaust cam retard with RPM. Perhaps with intake manifold pressure too, but that's not a high priority yet.
 
-* Monitor the state of the device from the driver's seat using a PLX DM-100. This product is likely to be retired, which is unfortunate.
+* Monitor the state of the device from the driver's seat using a PLX DM-100. (This product is likely to be retired, which is unfortunate.)
 
 * Monitor the state of the device with a laptop using the same USB cable used to reprogram the Arduino.
 
