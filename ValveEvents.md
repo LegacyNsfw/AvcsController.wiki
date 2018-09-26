@@ -4,15 +4,15 @@ Durations are 240/240
 
 **Valve events**
 
-Intake retarded: open at 4 ATDC, close at 65 ABDC
+Intake retarded: open at 5 ATDC, close at 65 ABDC
 
-Intake advanced: open at 15 BTDC, close at 45 ABDC
+Intake advanced: open at 25 BTDC, close at 35 ABDC
 
-Exhaust: open at 65 BBDC, close at 5 ATDC
+Exhaust: open at 55 BBDC, close at 5 ATDC
 
 **Overlap**
 
-Maximum 20 degrees (intake advanced)
+Maximum 30 degrees (intake advanced)
 
 Minimum 0 degrees (intake retarded)
 
@@ -20,11 +20,11 @@ Minimum 0 degrees (intake retarded)
 
 Intake centerline, retarded: 125
 
-Intake centerline, advanced: 105
+Intake centerline, advanced: 95
 
 Exhaust centerline: 115
 
-AKA "120 -5" with the intake retarded, "110 +5" with the intake advanced.
+AKA "120 -5" with the intake retarded, "105 +10" with the intake advanced.
 
 # EJ25 single AVCS cams at 0.050
 
@@ -34,13 +34,13 @@ Durations are 204/208
 
 Intake retarded: open at -23, close at 47
 
-Intake advanced: open at -3, close at 27 
+Intake advanced: open at 7, close at 17 
 
 Exhaust: open at 39, close at -11
 
 **Overlap**
 
-Maximum -14 (intake advanced)
+Maximum -4 (intake advanced)
 
 Minimum -34 (intake retarded)
 
