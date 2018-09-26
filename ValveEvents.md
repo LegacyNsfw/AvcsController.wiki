@@ -52,15 +52,15 @@ Durations are 272/272
 
 Intake retarded: open at 6, close at 86
 
-Intake advanced: open at 26, close at 66
+Intake advanced: open at 36, close at 56
 
 Exhaust advanced: open at 82, close at 10
 
-Exhaust retarded: opena at 67, close at 25
+Exhaust retarded: opena at 52, close at 40
 
 **Overlap**
 
-Max overlap 51
+Max overlap 76
 
 Min overlap 16
 
@@ -68,11 +68,11 @@ Min overlap 16
 
 Intake centerline, retarded: 130
 
-Intake centerline, advanced: 110
+Intake centerline, advanced: 100
 
 Exhaust centerline, advanced: 126
 
-Exhaust centerline, retarded: 111
+Exhaust centerline, retarded: 96
 
 # BC 272 Dual-AVCS cams at 0.050
 
@@ -90,7 +90,7 @@ Exhaust retarded: open at 27, close at +15
 
 **Overlap**
 
-Max overlap 1
+Max overlap 26
 
 Min overlap -34
 
