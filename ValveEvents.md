@@ -81,16 +81,13 @@ Durations are 222/222
 **Valve Events**
 
 Intake retarded: open at -19, close at 61
-
-Intake advanced: open at 1, close at 41
+ Intake advanced: open at 11, close at 31
 
 Exhaust advanced: open at 57, close at -15
-
-Exhaust retarded: open at 42, close at 0
+ Exhaust retarded: open at 27, close at +15
 
 **Overlap**
 
 Max overlap 1
-
-Min overlap -34
+ Min overlap -34
 
