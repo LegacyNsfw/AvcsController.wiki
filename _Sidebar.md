@@ -1,9 +1,6 @@
 [Home](https://github.com/LegacyNsfw/AvcsController/wiki)
 
 
-[Valve Events](https://github.com/LegacyNsfw/AvcsController/wiki/ValveEvents)
-
-
 [Electrical Signals](https://github.com/LegacyNsfw/AvcsController/wiki/Electrical-Signals)
 
 
@@ -11,3 +8,6 @@
 
 
 [Misc Pics](https://github.com/LegacyNsfw/AvcsController/wiki/Miscellaneous-Pictures)
+
+
+[Valve Events](https://github.com/LegacyNsfw/AvcsController/wiki/ValveEvents)
