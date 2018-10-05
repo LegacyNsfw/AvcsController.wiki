@@ -4,6 +4,9 @@
 [Valve Events](https://github.com/LegacyNsfw/AvcsController/wiki/ValveEvents)
 
 
+[Electrical Signals](https://github.com/LegacyNsfw/AvcsController/wiki/Electrical-Signals)
+
+
 [Crank Sensor](https://github.com/LegacyNsfw/AvcsController/wiki/Crank-Position-Sensor)
 
 
